@@ -1,8 +1,14 @@
 # Perde
 
+<img src="Resources/icon.png" width="96" alt="">
+
 **Hide your private things before you share your screen, and bring them all back with the same key.**
 
 [Türkçe](README.tr.md)
+
+![Pressing the shortcut hides the desktop files, the wallpaper and a private chat. The presentation stays.](demo/demo.en.gif)
+
+<sub>An illustration, not a recording.</sub>
 
 Perde (Turkish for "curtain") is a small menu bar app for macOS 14 and later. Press ⌃⌥⌘P and it:
 
@@ -11,6 +17,14 @@ Perde (Turkish for "curtain") is a small menu bar app for macOS 14 and later. Pr
 - silences notifications, after a one-time setup
 
 Press it again and everything returns. Apps you had already hidden stay hidden.
+
+## Install
+
+1. Download the zip from the [latest release](https://github.com/gencaykete/perde/releases/latest), open it, and move Perde to Applications.
+2. Open Perde. macOS warns that it cannot check the app, because it is not notarized by Apple. Close the warning.
+3. Go to System Settings > Privacy & Security, scroll down, and choose **Open Anyway** next to Perde. This is needed once.
+
+If you would rather not, build it yourself. It runs on Apple silicon and Intel.
 
 ## Build
 

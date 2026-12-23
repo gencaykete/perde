@@ -1,8 +1,14 @@
 # Perde
 
+<img src="Resources/icon.png" width="96" alt="">
+
 **Ekranını paylaşmadan önce özel şeylerini gizle, aynı tuşla hepsini geri getir.**
 
 [English](README.md)
+
+![Kısayola basınca masaüstü dosyaları, duvar kâğıdı ve özel sohbet gizleniyor, sunum açık kalıyor.](demo/demo.tr.gif)
+
+<sub>Bu bir çizimdir, ekran kaydı değildir.</sub>
 
 Perde, macOS 14 ve üzeri için küçük bir menü çubuğu uygulaması. ⌃⌥⌘P tuşlarına basınca:
 
@@ -11,6 +17,14 @@ Perde, macOS 14 ve üzeri için küçük bir menü çubuğu uygulaması. ⌃⌥�
 - bir kerelik kurulumdan sonra bildirimleri susturur
 
 Yeniden basınca her şey geri gelir. Zaten gizlemiş olduğun uygulamalar gizli kalır.
+
+## Kurulum
+
+1. [Son sürümden](https://github.com/gencaykete/perde/releases/latest) zip dosyasını indir, aç ve Perde'yi Uygulamalar klasörüne taşı.
+2. Perde'yi aç. Uygulama Apple tarafından onaylanmadığı için macOS onu denetleyemediğini söyler. Uyarıyı kapat.
+3. Sistem Ayarları > Gizlilik ve Güvenlik bölümünde aşağı in, Perde'nin yanındaki **Yine de Aç** düğmesine bas. Bu bir kez gerekir.
+
+İstemezsen kendin derleyebilirsin. Apple işlemcili ve Intel Mac'lerde çalışır.
 
 ## Derleme
 
